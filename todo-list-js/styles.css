@@ -1,0 +1,115 @@
+* { 
+    box-sizing: border-box; 
+}
+
+    body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #F1F2F2;
+    color: #20203A;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+    }
+
+
+    .app {
+    background: #fff;
+    width: 100%;
+    max-width: 440px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(43, 41, 109, 0.12);
+    padding: 26px;
+    }
+
+
+    h1 { 
+    color: #2B296D; 
+    font-size: 22px; 
+    margin: 0 0 4px; }
+
+
+    .sub { 
+    color: #6E6E80; 
+    font-size: 13px; 
+    margin: 0 0 20px; }
+
+
+    .fila { 
+        display: flex; 
+        gap: 8px; 
+        margin-bottom: 16px; 
+    }
+
+
+    #nuevaTarea {
+    flex: 1;
+    padding: 11px 12px;
+    border: 1.5px solid #CFD0DA;
+    border-radius: 8px;
+    font-size: 15px;
+    }
+
+
+    #nuevaTarea:focus { 
+        outline: none; 
+        border-color: #0E6689; 
+    }
+
+
+    #agregar {
+    background: #0E6689;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0 18px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    }
+
+
+
+    #agregar:hover { 
+        background: #0b4f68; 
+    }
+
+    #lista { 
+        list-style: none; 
+        padding: 0; 
+        margin: 0; 
+    }
+
+    #lista li {
+    background: #F7F7FA;
+    border: 1px solid #E7E7EE;
+    border-radius: 8px;
+    padding: 11px 12px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+
+    /* Clase para tachar una tarea hecha. La activás desde el JS con classList */
+    #lista li.hecha {
+    text-decoration: line-through;
+    color: #9A9AAB;
+    background: #EFEFF3;
+    }
+
+    #contador { 
+        color: #2B296D; 
+        font-weight: 600; 
+        font-size: 14px; 
+        margin-top: 16px; 
+    }
+
+    .eliminar {
+        border:none;
+        cursor: pointer;
+        background-color: transparent;
+        font-size: 1.2rem;
+    }
