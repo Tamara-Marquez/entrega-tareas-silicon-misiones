@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #F8F8FF;
+    }
+
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    margin: 15px;
+}
+
+h1 {
+    text-align: center;
+    font-size: x-large;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    padding: 20px;
+    grid-column: 1 / -1;
+
+}
+
+.linea{
+    grid-column: 1/-1;
+    height: 10px;
+    width: 100%;
+    color: black;
+}
+
+.textarea {
+    margin: 20px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+textarea {
+    width: 80%;
+    height: 250px;
+    resize: vertical;
+    font-family: inherit;
+    border: 2px solid gray;
+    border-radius: 10px;
+    background-color: #F5FFFA;
+    padding: 15px 20px;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+textarea:focus {
+    border: 2px solid #093920;
+    outline: none;
+}
+
+textarea::placeholder {
+    color: rgb(73, 72, 72);
+    font-style: italic;
+}
+
+
+.boxes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px;
+    
+
+}
+
+.box {
+    background-color: #8FBC8F;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(56, 95, 82, 0.5);
+}
+
+#eliminar {
+    width: 50px;
+    height: 50px;
+    margin-left: 20px;
+    border-radius: 15px;
+    border: 2px solid rgb(73, 72, 72);;
+    cursor: pointer;
+}
+
+.excedido {
+    border: 2px solid red;
+    color: red;
+}
+
+.progreso-container {
+    width: 100%;
+    height: 10px;
+    background-color: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progreso-barra {
+    height: 100%;
+    width: 0%;
+    background-color: green;
+    transition: width 0.2s ease;
+}
+
+.barra-excedida {
+    height: 100%;
+    width: 0%;
+    background-color: red;
+    transition: width 0.2s ease;
+}
+
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+    .boxes {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        margin: 5px;
+        box-sizing: border-box;
+    }
+
+    #eliminar {
+        margin-right: 10px;
+    }
+}

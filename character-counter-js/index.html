@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Trabajo práctico n° 2</title>
+
+</head>
+<body>
+    <main>
+        <h1>Bienvenido al trabajo práctico n° 2 </h1>
+
+        <div class="textarea">
+            <textarea name="texto" id="texto" placeholder="Escribir aquí..."></textarea>
+            <button id="eliminar" type="button"> ❌ </button>
+        </div>
+        
+        <div class="boxes">
+            <p class="box">
+                Carácteres: <br><br><span id="caracteres"> 0 </span>
+            </p>
+            
+            <p class="box">
+                Palabras: <br><br><span id="palabras"> 0 </span>
+            </p>
+
+            <p class="box">
+                Sin espacio: <br><br><span id="sinEspacios"> 0 </span>
+            </p>
+
+            <p class="box">
+                Restante: <br><br><span id="restantes"> 200 </span>
+            </p>
+        </div>
+
+        <div class="progreso-container">
+            <div class="progreso-barra" id="barraProgreso"></div>
+        </div>
+
+    </main>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
