@@ -39,7 +39,13 @@ function generarPassword() {
     resultado+= permitidos[Math.floor(Math.random() * permitidos.length)]
   }
 
-  setPassword(resultado);
+  if (permitidos=== "") {
+    return
+  } else {
+      setPassword(resultado);
+  }
+
+  
 }
 
 
